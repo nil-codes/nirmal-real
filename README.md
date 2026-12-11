@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123b25,100:163b85&height=250&section=header&text=Nirmal%20Barman&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Cloud%20%7C%20Cybersecurity&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123b25,100:163b85&height=250&section=header&text=Nil%20Barman&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Cloud%20%7C%20Cybersecurity&descAlignY=60&descSize=18"/>
 
 ### Engineering innovation. Securing the digital future.
 
@@ -12,7 +12,7 @@ to **Automation and Cybersecurity.**
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nil-barman/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nil_barman_/)
 [![Gmail](https://img.shields.io/badge/GMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nilbarman1998@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github)](https://github.com/nirmal-real)
+[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github)](https://github.com/nil-codes)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&color=brightgreen&style=flat-square)
 
@@ -27,7 +27,7 @@ to **Automation and Cybersecurity.**
 
 ## About Me
 
-I'm **Nirmal Barman**, a technology professional passionate about building secure, scalable and high-performance digital solutions.
+I'm **Nil Barman**, a technology professional passionate about building secure, scalable and high-performance digital solutions.
 
 My interests and areas of work include:
 
