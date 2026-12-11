@@ -35,7 +35,6 @@ My interests and areas of work include:
 - AWS & Cloud Infrastructure
 - DevOps & Deployment Automation
 - Cybersecurity & VAPT
-- Server Management & Website Security
 - AI-powered Tools & Automation
 
 I believe in continuous learning, innovation and creating technology that solves real-world problems while maintaining security, reliability and performance.
@@ -55,7 +54,6 @@ I believe in continuous learning, innovation and creating technology that solves
 ## Projects
 
 - **Web Application Development** — Building modern, responsive and scalable web applications.
-- **Cloud Security Assessment** — Identifying cloud infrastructure vulnerabilities and security misconfigurations.
 - **Cybersecurity Automation Tools** — Developing tools to simplify security assessments and reporting.
 - **Cloud Infrastructure Management** — Managing cloud resources, servers and deployments.
 - **Website Deployment & Optimization** — Improving website performance, reliability and security.
