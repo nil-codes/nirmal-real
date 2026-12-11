@@ -34,7 +34,6 @@ My interests and areas of work include:
 - Web Application Development
 - AWS & Cloud Infrastructure
 - DevOps & Deployment Automation
-- Cybersecurity & VAPT
 - AI-powered Tools & Automation
 
 I believe in continuous learning, innovation and creating technology that solves real-world problems while maintaining security, reliability and performance.
